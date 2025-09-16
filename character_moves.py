@@ -59,6 +59,10 @@ def draw_boy(x: float, y: float):
 
 
 def draw_triangle_left():
+    y = 70
+    for x in range(20, 400, 5):
+        y +=5
+        draw_boy(x, y)
     pass
 
 
