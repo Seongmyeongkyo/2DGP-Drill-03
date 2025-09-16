@@ -71,6 +71,8 @@ def draw_triangle_right():
 
 
 def draw_triangle_bottom():
+    for x in range(780, 20, -5):
+        draw_boy(x, 70)
     pass
 
 
