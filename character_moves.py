@@ -58,7 +58,27 @@ def draw_boy(x: float, y: float):
     delay(0.01)
 
 
+def draw_triangle_left():
+    pass
+
+
+def draw_triangle_right():
+    y = 450
+    for x in range(400, 780, 5):
+        y -= 5
+        draw_boy(x, y)
+    pass
+
+
+def draw_triangle_bottom():
+    pass
+
+
 def move_triangle():
+    print("move triangle")
+    draw_triangle_left()
+    draw_triangle_right()
+    draw_triangle_bottom()
     pass
 
 
