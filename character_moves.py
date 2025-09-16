@@ -46,8 +46,8 @@ def move_circle():
     print("move circle")
     r = 200
     for deg in range(0, 360):
-        x = r * math.cos(math.radians(deg)) + 400
-        y = r * math.sin(math.radians(deg)) + 300
+        x = 400 + (r * math.cos(math.radians(deg)))
+        y = 300 - (r * math.sin(math.radians(deg)))
         draw_boy(x, y)
     pass
 
@@ -89,9 +89,9 @@ def move_triangle():
 
 
 while True:
-    # move_circle()
+    move_circle()
     # move_rectangle()
-    move_triangle()
+    # move_triangle()
     break
     pass
 
